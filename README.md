@@ -47,7 +47,7 @@ Measure	Description
 
 ```Price per Unit = DIVIDE([Total Value], [Total Units])	Average selling price per unit```
 
-```YoY % Change = YoY Growth % = DIVIDE([Total Value] - [Total Value LY], [Total Value LY])```
+```YoY % Growth = YoY Growth % = DIVIDE([Total Value] - [Total Value LY], [Total Value LY])```
 
 # 6. Report Pages & Features
 # Overview
